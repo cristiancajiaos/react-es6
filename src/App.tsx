@@ -43,10 +43,12 @@ function App() {
 
   let {firstName, lastName, age, country = 'Norway'} = person;
 
-  /* Spread operator */
+  /* Spread operator with array */
   const numbersOne = [1,2,3];
   const numbersTwo = [4,5,6];
   const numbersCombined = [...numbersOne, ...numbersTwo];
+
+  const [one, two, ...rest] = numbersCombined;
 
   return (
     <section className="main">
@@ -107,6 +109,16 @@ function App() {
       <h3>Example 1</h3>
       <ul>
         {numbersCombined.map(number => 
+          <li key={number}>{number}</li>
+        )}
+      </ul>
+
+      <h3>Example 2</h3>
+      <p>One: {one}</p>
+      <p>Two: {two}</p>
+      <p>Rest:</p>
+      <ul>
+        {rest.map(number => 
           <li key={number}>{number}</li>
         )}
       </ul>
