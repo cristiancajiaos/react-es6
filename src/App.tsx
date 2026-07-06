@@ -74,9 +74,36 @@ function App() {
 
   const fooMessage = message;
 
-  /* Operator Ternario */
+  /* Ternary Operator */
 
   const otherAge = 20;
+
+  /* Template Strings */
+
+  const anotherName = 'John';
+  const anotherLastName = 'Doe';
+  const anotherAge = 30;
+
+  const variousLines = `
+    <div>
+      <p>Line 1</p>
+    </div>
+    <div>
+      <p>Line 2</p>
+    </div>
+    <div>
+      <p>Line 3</p>
+    </div>
+  `;
+
+  const moreLines = `
+   John:
+     Hello, how are you?
+   Jane:
+     I'm fine, thanks!  
+  `
+
+  const items = ['apple', 'banana', 'orange'];
 
   return (
     <section className="main">
@@ -171,6 +198,18 @@ function App() {
 
       <h2>Ternary Operator</h2>
       <p>{otherAge >= 18 ? 'This user is over 18' : 'This user is under 18'}</p>
+
+      <hr/>
+
+      <h2>Template Strings</h2>
+      <p>{`Hi, I'm ${anotherName} ${anotherLastName}. I'm ${anotherAge} years old.`}</p>
+
+      {`${variousLines}`}
+
+      {`${moreLines}`}
+
+      <p>you have {items.length} items</p>
+      <p>{items.map(item => ` - ${item}`).join('\n')}</p>
 
     </section>
   )
