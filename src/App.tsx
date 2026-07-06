@@ -34,6 +34,20 @@ function App() {
 
   const [date, month, year] = dateInfo(new Date());
 
+  /* Destructuring Objects */
+  const person = {
+    firstName: 'Perico',
+    lastName: 'De Los Palotes',
+    age: 50
+  };
+
+  let {firstName, lastName, age, country = 'Norway'} = person;
+
+  /* Spread operator */
+  const numbersOne = [1,2,3];
+  const numbersTwo = [4,5,6];
+  const numbersCombined = [...numbersOne, ...numbersTwo];
+
   return (
     <section className="main">
       <h2>Classes</h2>
@@ -79,6 +93,23 @@ function App() {
       <p>Month of Today: {month}</p>
       <p>Year of Today: {year}</p>
 
+      <hr/>
+
+      <h2>Destructuring Objects</h2>
+      <p>firstName: {firstName}</p>
+      <p>lastName: {lastName}</p>
+      <p>age: {age}</p>
+      <p>Comes from: {country}</p>
+
+      <hr/>
+
+      <h2>Spread operator with arrays</h2>
+      <h3>Example 1</h3>
+      <ul>
+        {numbersCombined.map(number => 
+          <li key={number}>{number}</li>
+        )}
+      </ul>
 
     </section>
   )
