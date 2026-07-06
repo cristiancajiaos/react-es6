@@ -74,6 +74,10 @@ function App() {
 
   const fooMessage = message;
 
+  /* Operator Ternario */
+
+  const otherAge = 20;
+
   return (
     <section className="main">
       <h2>Classes</h2>
@@ -162,6 +166,11 @@ function App() {
       <p>New name: {newName}</p>
       <p>New Age: {newAge}</p>
       <p>Message: {message()}</p>
+
+      <hr/>
+
+      <h2>Ternary Operator</h2>
+      <p>{otherAge >= 18 ? 'This user is over 18' : 'This user is under 18'}</p>
 
     </section>
   )
