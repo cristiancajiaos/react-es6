@@ -1,22 +1,24 @@
 
 import { Car } from './classes/Car'
 import { Model } from './classes/Model';
+import { name, age } from './constants/Constants';
+import message from './constants/Message';
 
 var foo = 1;
 
 function App() {
-  /* Clases */
+  /* Classes */
   const myCar = new Car("Ford");
   const myModel = new Model("Ford", "T");
 
-  /* Funciones Arrow */
+  /* Arrow Functions */
   const greeting = (name: string) => `Hello, ${name}`;
 
   /* Variables */
   let bar = 2;
   const baz = 3;
 
-  /* Método .map() */
+  /* .map() method */
   const numbers = [1,2,3,4];
   const doubledNumbers = numbers.map(x => x * 2);
 
@@ -64,6 +66,13 @@ function App() {
   };
 
   const newCar = {...otherCar, ...otherCarMode};
+
+  /* Modules */
+
+  const newName = name;
+  const newAge = age;
+
+  const fooMessage = message;
 
   return (
     <section className="main">
@@ -146,6 +155,13 @@ function App() {
       <p>Color: {newCar.color}</p>
       <p>Type: {newCar.type}</p>
       <p>Year: {newCar.year}</p>
+
+      <hr/>
+
+      <h2>Modules</h2>
+      <p>New name: {newName}</p>
+      <p>New Age: {newAge}</p>
+      <p>Message: {message()}</p>
 
     </section>
   )
