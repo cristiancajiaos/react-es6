@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import './App.css'
 import { Car } from './classes/Car'
 import { Model } from './classes/Model';
