@@ -5,18 +5,24 @@ import { Model } from './classes/Model';
 var foo = 1;
 
 function App() {
+  /* Clases */
   const myCar = new Car("Ford");
-
   const myModel = new Model("Ford", "T");
 
+  /* Funciones Arrow */
   const greeting = (name: string) => `Hello, ${name}`;
 
+  /* Variables */
   let bar = 2;
-
   const baz = 3;
 
+  /* Método .map() */
   const numbers = [1,2,3,4];
   const doubledNumbers = numbers.map(x => x * 2);
+
+  /* Destructuring Arrays */
+  const vehicles = ['mustang', 'f-150', 'expedition'];
+  const [car, truck, suv] = vehicles;
 
   return (
     <section className="main">
@@ -49,6 +55,13 @@ function App() {
           <li key={number}>{number}</li>
         )}
       </ul>
+
+      <hr/>
+
+      <h2>Destructuring Arrays</h2>
+      <p>Car: {car}</p>
+      <p>Truck: {truck}</p>
+      <p>SUV: {suv}</p>
 
     </section>
   )
