@@ -50,6 +50,21 @@ function App() {
 
   const [one, two, ...rest] = numbersCombined;
 
+  /* Spread operator with objects */
+  const otherCar = {
+    brand: 'Ford',
+    model: 'Mustang',
+    color: 'red'
+  };
+
+  const otherCarMode = {
+    type: 'car',
+    year: 2021,
+    color: 'yellow'
+  };
+
+  const newCar = {...otherCar, ...otherCarMode};
+
   return (
     <section className="main">
       <h2>Classes</h2>
@@ -122,6 +137,15 @@ function App() {
           <li key={number}>{number}</li>
         )}
       </ul>
+
+      <hr/>
+
+      <h2>Spread operator with objects</h2>
+      <p>Brand: {newCar.brand}</p>
+      <p>Model: {newCar.model}</p>
+      <p>Color: {newCar.color}</p>
+      <p>Type: {newCar.type}</p>
+      <p>Year: {newCar.year}</p>
 
     </section>
   )
