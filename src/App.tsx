@@ -24,6 +24,16 @@ function App() {
   const vehicles = ['mustang', 'f-150', 'expedition'];
   const [car, truck, suv] = vehicles;
 
+  function dateInfo(dat: Date) {
+    const d = dat.getDate();
+    const m = dat.getMonth() + 1;
+    const y = dat.getFullYear();
+
+    return [d, m, y]
+  }
+
+  const [date, month, year] = dateInfo(new Date());
+
   return (
     <section className="main">
       <h2>Classes</h2>
@@ -59,9 +69,16 @@ function App() {
       <hr/>
 
       <h2>Destructuring Arrays</h2>
+      <h3>Example 1</h3>
       <p>Car: {car}</p>
       <p>Truck: {truck}</p>
       <p>SUV: {suv}</p>
+
+      <h3>Example 2</h3>
+      <p>Date of Today: {date}</p>
+      <p>Month of Today: {month}</p>
+      <p>Year of Today: {year}</p>
+
 
     </section>
   )
